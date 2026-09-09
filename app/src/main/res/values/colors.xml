@@ -8,5 +8,12 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="card_foreground">@color/white</color>
+    <!-- Dark Theme Colors -->
+    <color name="dark_background">#FF2C2C2C</color>
+    <color name="dark_card_background">#FF1A1A1A</color>
+    <color name="header_coral">#FFEF6C4A</color>
+    <color name="text_light">#FFFFFFFF</color>
+    <color name="text_secondary">#FFCCCCCC</color>
+
+    <color name="card_foreground">@color/dark_card_background</color>
 </resources>

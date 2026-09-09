@@ -11,4 +11,6 @@
     <string name="profile_hobby_first_text">🥇 Playing videogames</string>
     <string name="profile_hobby_second_text">🥈 Watching movies</string>
     <string name="profile_hobby_third_text">🥉 Playing football</string>
+
+    <string name="profile_image_description">Profile picture</string>
 </resources>
