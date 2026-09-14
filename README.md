@@ -21,7 +21,7 @@ This app is a personal profile card that displays my name, a brief bio about mys
 
 Here's a walkthrough of implemented features:
 
-[Video Walkthrough](https://drive.google.com/file/d/10GueGBVqKL0QrDVF_hTomnmQcYFZ-Bbn/view?usp=drive_link)
+[Video Walkthrough](https://drive.google.com/file/d/10GueGBVqKL0QrDVF_hTomnmQcYFZ-Bbn/view?usp=sharing)
 
 ## Notes
 
